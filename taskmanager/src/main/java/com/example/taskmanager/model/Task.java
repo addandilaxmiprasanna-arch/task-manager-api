@@ -1,9 +1,15 @@
-package com.example.taskmanager.Model;
+package com.example.taskmanager.model;
+
+import jakarta.validation.constraints.NotBlank;
 
 public class Task {
 
     private Long id;
+
+    @NotBlank(message = "Title cannot be empty")
     private String title;
+
+    @NotBlank(message = "Status cannot be empty")
     private String status;
 
     public Task() {}
