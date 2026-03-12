@@ -1,5 +1,5 @@
-package com.example.taskmanager.Repository;
-import com.example.taskmanager.Model.Task;
+package com.example.taskmanager.repository;
+import com.example.taskmanager.model.Task;
 import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
@@ -14,7 +14,8 @@ public class TaskRepository {
         return tasks;
     }
 
-    public void save(Task task) {
+    public Task save(Task task) {
         tasks.add(task);
+        return task;
     }
 }
